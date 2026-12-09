@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"/carsales/_next/static/chunks/0rb4i_e0yn8i7.js"
+3:"/carsales/_next/static/chunks/20-pihlvg9d9u.js"
+4:I[33499,["$2","$3"],"I18nProvider"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:"/carsales/_next/static/chunks/36f8q18nhi5ul.js"
+8:I[29306,["$2","$3","$7"],"default"]
+9:I[84707,["$2","$3"],"Tour"]
+a:I[40865,["$2","$3"],"SwRegister"]
+f:I[47257,["$2","$3"],"ClientPageRoot"]
+10:"/carsales/_next/static/chunks/3xgdey5024p2v.js"
+11:I[71685,["$2","$3","$10"],"default"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1d:I[68027,["$2","$3"],"default",1]
+:HL["/carsales/_next/static/chunks/0-r_8excdjzoz.css","style"]
+:HL["/carsales/_next/static/chunks/25qnnsrnhetrd.css","style"]
+:HL["/carsales/_next/static/media/31492d5cb52598a7-s.p.3arxh35s5-kc0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/3af22c4065bbc972-s.p.2larz95hjqw9x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/5016fbdfc634340b-s.p.2lpos000q_nzo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/6f864d052989467c-s.p.240fzfer9e_rh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/8d472e246568d62d-s.p.22ggkaf3lyu8c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/b5363c3b0545cfa1-s.p.0s4utfvp8prsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/c52d0a8a47055bb1-s.p.2p4adm_386h58.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/carsales/_next/static/media/cbeb9a28518e6bbd-s.p.1zrwl0c4yv3pr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"Component":"$11","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@12","$@13"]}}],[["$","script","script-0",{"src":"/carsales/_next/static/chunks/3xgdey5024p2v.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":"percurso","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","admin","percurso",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/carsales/_next/static/chunks/0-r_8excdjzoz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/carsales/_next/static/chunks/25qnnsrnhetrd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/carsales/_next/static/chunks/0rb4i_e0yn8i7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/carsales/_next/static/chunks/20-pihlvg9d9u.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-PT","className":"K5-r2W_variable dqRD1a_variable","children":["$","body",null,{"children":[["$","$L4",null,{"children":[["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/carsales/_next/static/chunks/0-r_8excdjzoz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/carsales/_next/static/chunks/25qnnsrnhetrd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"3kxbder5kr1graa8ivUlw"}
+c:C
+12:{}
+13:"$e:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#1E1E1C"}]]
+1e:I[27201,["$2","$3"],"IconMark"]
+16:null
+1c:[["$","title","0",{"children":"Vende o Teu Carro"}],["$","meta","1",{"name":"description","content":"Vende o teu carro a um particular sem conheceres o comprador. A VTC inspeciona, combina o preço contigo e trata de tudo com o comprador."}],["$","link","2",{"rel":"manifest","href":"/carsales/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"VTC"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","7",{"rel":"icon","href":"/carsales/favicon.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/carsales/icons/apple-touch-icon.png"}],["$","$L1e","9",{}]]

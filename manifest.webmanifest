@@ -1,0 +1,20 @@
+{
+  "name": "Vende o Teu Carro",
+  "short_name": "VTC",
+  "description": "Vende o teu carro a um particular sem conheceres o comprador.",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E1E1C",
+  "theme_color": "#1E1E1C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Comprar carro", "url": "./comprar/" },
+    { "name": "A minha venda", "url": "./painel/" }
+  ]
+}
