@@ -1,0 +1,7 @@
+:HL["/carsales/_next/static/chunks/0t40bejgtjw_m.css","style"]
+:HL["/carsales/_next/static/chunks/078c99edbg4ew.css","style"]
+:HL["/carsales/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"ref","t":"d","k":"0137","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"carro","h":262240,"c":"$Q2"}]]
+0:{"b":"5U4a2np68mVcG8rcoACig","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
